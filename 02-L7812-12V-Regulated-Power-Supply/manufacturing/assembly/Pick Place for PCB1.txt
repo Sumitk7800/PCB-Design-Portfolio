@@ -1,0 +1,20 @@
+Altium Designer Pick and Place Locations
+C:\Users\Public\Documents\Altium\single_pcb\Project Outputs for single_pcb\Pick Place for PCB1.txt
+
+========================================================================================================================
+File Design Information:
+
+Date:       29/09/26
+Time:       23:21
+Revision:   ac9603510d8c873b91e2a6a7aade0b2a68361f16
+Variant:    No variations
+Units used: mil
+
+Designator Comment          Layer    Footprint             Center-X(mil) Center-Y(mil) Rotation Description                                                                                       
+U1         L7812            TopLayer TO-263_M              4115.000      3574.134      90       "Positive Voltage Regulator, 3-Pin D2PAK, Tape and Reel"                                          
+R1         1K               TopLayer RESC2013X60X35ML10T20 3990.000      3215.000      0        "Chip Resistor, 1 KOhm, +/- 1%, 125 mW, -55 to 155 degC, 0805 (2012 Metric), RoHS, Tape and Reel" 
+J2         "Terminal Block" TopLayer 691214110002          4528.898      3320.000      0        "2141 Series 3.5MM Pitch Straight, Pcb Terminal Block, Through Hole, 2 Way"                       
+J1         KLDX-0202-A      TopLayer KYCN-KLDX-0202-A_V    3612.520      3571.063      90       "DC Power Jack, 24 V, 3.5 A, -25 to 85 degC, 3-Pin THD, RoHS"                                     
+D1         2.5V             TopLayer FP-KP-2012MGC-MFG     4160.000      3191.260      90       "LED, Low Power, Green, SMD, 20 mA, 2.1 V, 570 nm"                                                
+C2         470uF            TopLayer FP-FTF-MFG            4530.000      3740.000      90       "CAP ALUM 470UF 20% 25V SMD"                                                                      
+C1         470uF            TopLayer FP-FTF-MFG            3700.000      3170.000      90       "CAP ALUM 470UF 20% 25V SMD"                                                                      

@@ -1,0 +1,22 @@
+Output: Gerber Files
+Type  : Gerber
+From  : Variant [[No Variations]] of Project [Water_Level.PrjPcb]
+   Generated File[Water_level_PCB1.GTO]
+   Generated File[Water_level_PCB1.GTP]
+   Generated File[Water_level_PCB1.GTS]
+   Generated File[Water_level_PCB1.GTL]
+   Generated File[Water_level_PCB1.GBL]
+   Generated File[Water_level_PCB1.GBS]
+   Generated File[Water_level_PCB1.GBP]
+   Generated File[Water_level_PCB1.GBO]
+   Generated File[Water_level_PCB1.GM1]
+   Generated File[Water_level_PCB1.GKO]
+   Generated File[Water_level_PCB1.GM]
+   Generated File[Water_level_PCB1.EXTREP]
+   Generated File[Water_level_PCB1.REP]
+
+
+Files Generated   : 13
+Documents Printed : 0
+
+Finished Output Generation At 11:41:32 AM On 11/11/2026

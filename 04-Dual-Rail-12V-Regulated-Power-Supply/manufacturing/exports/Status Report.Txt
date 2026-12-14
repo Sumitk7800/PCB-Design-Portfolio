@@ -1,0 +1,22 @@
+Output: Gerber X2 Files
+Type  : GerberX2
+From  : Variant [[No Variations]] of Project [Regulate Power Supply.PrjPcb]
+   Generated File[12V_regulator_PCB1_Copper_Signal_Top.gbr]
+   Generated File[12V_regulator_PCB1_Copper_Signal_Bot.gbr]
+   Generated File[12V_regulator_PCB1_Legend_Top.gbr]
+   Generated File[12V_regulator_PCB1_Legend_Bot.gbr]
+   Generated File[12V_regulator_PCB1_Soldermask_Top.gbr]
+   Generated File[12V_regulator_PCB1_Soldermask_Bot.gbr]
+   Generated File[12V_regulator_PCB1_Paste_Top.gbr]
+   Generated File[12V_regulator_PCB1_Paste_Bot.gbr]
+   Generated File[12V_regulator_PCB1_Profile.gbr]
+   Generated File[12V_regulator_PCB1_NPTH_Drill.gbr]
+   Generated File[12V_regulator_PCB1_PTH_Drill.gbr]
+   Generated File[12V_regulator_PCB1.EXTREP]
+   Generated File[12V_regulator_PCB1.REP]
+
+
+Files Generated   : 13
+Documents Printed : 0
+
+Finished Output Generation At 10:10:03 AM On 10/7/2026
